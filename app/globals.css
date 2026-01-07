@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-luxury-cream text-luxury-brown-dark;
+  }
+  /* Remove scroll-behavior: smooth as Lenis handles smooth scrolling */
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/10;
+  }
+  
+  .luxury-gradient {
+    background: linear-gradient(
+      135deg,
+      rgba(139, 111, 71, 0.9) 0%,
+      rgba(212, 175, 55, 0.7) 100%
+    );
+  }
+  
+  .hero-overlay {
+    background: linear-gradient(
+      to bottom,
+      rgba(139, 111, 71, 0.4) 0%,
+      rgba(212, 175, 55, 0.3) 50%,
+      rgba(245, 241, 232, 0.95) 100%
+    );
+  }
+  
+  /* Custom scrollbar for webkit browsers */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #F5F1E8;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 5px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #B8941F;
+  }
+}
